@@ -6,3 +6,4 @@ __pycache__/
 .env.*
 _site/
 *.log
+/.github/workflows/pages.yml
