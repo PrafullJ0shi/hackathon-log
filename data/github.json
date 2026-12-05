@@ -1,0 +1,259 @@
+{
+  "generated_at": "2026-12-05T19:43:10.428260+05:30",
+  "generated_at_label": "5 Dec 2026, 7:43 PM IST",
+  "timezone": "Asia/Calcutta",
+  "user": {
+    "login": "PrafullJ0shi",
+    "name": "Prafull Joshi",
+    "bio": "Python automation, scraping, AI chatbots and data tools.",
+    "url": "https://github.com/PrafullJ0shi",
+    "avatar": "assets/avatar.jpg",
+    "public_repos": 60,
+    "joined": "22 Nov 2026, 1:44 PM IST"
+  },
+  "repos_origin": "pinned",
+  "repos": [
+    {
+      "name": "CareerConnect",
+      "description": "A job portal web application built with Python, Flask and SQLite: job listings, applications and user accounts.",
+      "url": "https://github.com/PrafullJ0shi/CareerConnect",
+      "language": "Python",
+      "stars": 0,
+      "updated": "26 Nov 2026, 10:31 AM IST",
+      "updated_iso": "2026-11-26T10:31:11+05:30",
+      "source": "pinned"
+    },
+    {
+      "name": "computing-systems-arena",
+      "description": "A game-style study app for Computing Systems: 13 weekly worlds, simulators, mock exams, flashcards, ranks and boss battles. Built with React, Vite and TypeScript.",
+      "url": "https://github.com/PrafullJ0shi/computing-systems-arena",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated": "26 Nov 2026, 10:31 AM IST",
+      "updated_iso": "2026-11-26T10:31:16+05:30",
+      "source": "pinned"
+    },
+    {
+      "name": "RupeeClarity",
+      "description": "Interest that Talks Back — a menu-driven C program that calculates, compares and explains Simple & Compound Interest in Indian Rupees.",
+      "url": "https://github.com/PrafullJ0shi/RupeeClarity",
+      "language": "HTML",
+      "stars": 0,
+      "updated": "26 Nov 2026, 10:31 AM IST",
+      "updated_iso": "2026-11-26T10:31:13+05:30",
+      "source": "pinned"
+    },
+    {
+      "name": "hyperliquid-btc-signal",
+      "description": "Hyperliquid BTC signal: reads whether the top 500 one-month leaders on Hyperliquid are, on balance, long or short Bitcoin, with a 95% interval, flows, whale tape, liquidations and a 30-day backtest that shows no edge…",
+      "url": "https://github.com/PrafullJ0shi/hyperliquid-btc-signal",
+      "language": "HTML",
+      "stars": 0,
+      "updated": "5 Dec 2026, 7:28 PM IST",
+      "updated_iso": "2026-12-05T19:28:50+05:30",
+      "source": "pinned"
+    },
+    {
+      "name": "metal-future-forecast",
+      "description": "Hyperliquid gold and silver positioning signal: reads how the 500 most profitable Hyperliquid wallets hold the xyz:GOLD and xyz:SILVER perpetuals and gives one LONG, SHORT or NEUTRAL reading per metal with a 95%…",
+      "url": "https://github.com/PrafullJ0shi/metal-future-forecast",
+      "language": "Python",
+      "stars": 0,
+      "updated": "5 Dec 2026, 6:56 PM IST",
+      "updated_iso": "2026-12-05T18:56:43+05:30",
+      "source": "pinned"
+    },
+    {
+      "name": "rolepool",
+      "description": "Rolepool: a crypto and web3 job board swept daily from 199 companies' official ATS feeds (Greenhouse, Lever, Ashby and more) and 5 job boards, with de-duplication, hiring momentum per company, published salaries and Atom…",
+      "url": "https://github.com/PrafullJ0shi/rolepool",
+      "language": "Python",
+      "stars": 0,
+      "updated": "5 Dec 2026, 9:50 AM IST",
+      "updated_iso": "2026-12-05T09:50:48+05:30",
+      "source": "pinned"
+    }
+  ],
+  "activity": [
+    {
+      "date": "5 Dec 2026, 7:30 PM IST",
+      "date_iso": "2026-12-05T19:30:52+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "liqwatch",
+      "repo_full": "PrafullJ0shi/liqwatch",
+      "repo_url": "https://github.com/PrafullJ0shi/liqwatch"
+    },
+    {
+      "date": "5 Dec 2026, 4:16 PM IST",
+      "date_iso": "2026-12-05T16:16:52+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 3:29 PM IST",
+      "date_iso": "2026-12-05T15:29:01+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 2:58 PM IST",
+      "date_iso": "2026-12-05T14:58:14+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 2:35 PM IST",
+      "date_iso": "2026-12-05T14:35:37+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 1:35 PM IST",
+      "date_iso": "2026-12-05T13:35:10+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 1:34 PM IST",
+      "date_iso": "2026-12-05T13:34:34+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 1:34 PM IST",
+      "date_iso": "2026-12-05T13:34:33+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 1:02 PM IST",
+      "date_iso": "2026-12-05T13:02:12+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 12:47 PM IST",
+      "date_iso": "2026-12-05T12:47:28+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 11:57 AM IST",
+      "date_iso": "2026-12-05T11:57:23+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 11:44 AM IST",
+      "date_iso": "2026-12-05T11:44:47+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 11:26 AM IST",
+      "date_iso": "2026-12-05T11:26:23+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 10:55 AM IST",
+      "date_iso": "2026-12-05T10:55:32+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 10:44 AM IST",
+      "date_iso": "2026-12-05T10:44:04+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 10:14 AM IST",
+      "date_iso": "2026-12-05T10:14:30+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "5 Dec 2026, 7:15 AM IST",
+      "date_iso": "2026-12-05T07:15:01+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "4 Dec 2026, 10:30 PM IST",
+      "date_iso": "2026-12-04T22:30:00+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to gh-pages",
+      "repo": "herd-of-top-traders",
+      "repo_full": "PrafullJ0shi/herd-of-top-traders",
+      "repo_url": "https://github.com/PrafullJ0shi/herd-of-top-traders"
+    },
+    {
+      "date": "4 Dec 2026, 1:04 AM IST",
+      "date_iso": "2026-12-04T01:04:27+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "trader-fingerprint",
+      "repo_full": "PrafullJ0shi/trader-fingerprint",
+      "repo_url": "https://github.com/PrafullJ0shi/trader-fingerprint"
+    },
+    {
+      "date": "4 Dec 2026, 1:00 AM IST",
+      "date_iso": "2026-12-04T01:00:53+05:30",
+      "action": "Pushed",
+      "detail": "1 commit to main",
+      "repo": "blind-test-arena",
+      "repo_full": "PrafullJ0shi/blind-test-arena",
+      "repo_url": "https://github.com/PrafullJ0shi/blind-test-arena"
+    }
+  ]
+}
