@@ -1,0 +1,17 @@
+{
+  "comment": "Events that are entered or in progress but are not always present in the register queue. No wallet details.",
+  "events": [
+    {
+      "name": "Agents Open for Business",
+      "platform": "Celo",
+      "url": "https://www.loops.house/agents-open-for-business",
+      "status": "building",
+      "deadline": "2026-12-07 14:30 IST",
+      "deadline_kind": "submission",
+      "project": "",
+      "project_url": "",
+      "certificate_url": "",
+      "source": "Enrolled 1 Dec 2026 (Loops House confirmation)."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "comment": "Known public project or repository links, keyed by a normalised event name. Prefer a GitHub repository over a profile page.",
+  "by_event": {
+    "code for change": {"project": "BinBuddy", "project_url": "https://github.com/PrafullJ0shi/binbuddy"},
+    "slay hacks": {"project": "BinBuddy", "project_url": "https://github.com/PrafullJ0shi/binbuddy"},
+    "arbiter hacks v1": {"project": "BinBuddy", "project_url": "https://github.com/PrafullJ0shi/binbuddy"},
+    "silicon valley buildathon": {"project": "BinBuddy", "project_url": "https://github.com/PrafullJ0shi/binbuddy"},
+    "ml empowerment build challenge 4.0": {"project": "scamscan", "project_url": "https://github.com/PrafullJ0shi/scamscan"},
+    "launchpad hacks": {"project": "evenly", "project_url": "https://github.com/PrafullJ0shi/evenly"},
+    "ai for medicine a global student hackathon on the future of care": {"project": "pulsemark", "project_url": "https://github.com/PrafullJ0shi/pulsemark"},
+    "stem2connect ai hackathon": {"project": "dimcheck", "project_url": "https://github.com/PrafullJ0shi/dimcheck"},
+    "build your first ai app": {"project": "asknotes", "project_url": "https://github.com/PrafullJ0shi/asknotes"},
+    "safespace hacks": {"project": "keyhole", "project_url": "https://github.com/PrafullJ0shi/keyhole"},
+    "green shift hacks": {"project": "sunroof", "project_url": "https://github.com/PrafullJ0shi/sunroof"},
+    "taskforge": {"project": "dayblocks", "project_url": "https://github.com/PrafullJ0shi/dayblocks"},
+    "ai openbuild": {"project": "inkdigit", "project_url": "https://github.com/PrafullJ0shi/inkdigit"},
+    "relate by neo4j hackathon": {"project": "tangle", "project_url": "https://github.com/PrafullJ0shi/tangle"},
+    "genhacks": {"project": "binaudit", "project_url": "https://github.com/PrafullJ0shi/binaudit"},
+    "hack for good open innovation hackathon vyuh 11.0": {"project": "binaudit", "project_url": "https://github.com/PrafullJ0shi/binaudit"},
+    "concordium trusted agents hackathon": {"project": "trustline", "project_url": "https://github.com/PrafullJ0shi/trustline"},
+    "2026 bittensor global hackathon": {"project": "herdcast", "project_url": "https://github.com/PrafullJ0shi/herdcast"},
+    "bharat academix global innovatex 2027": {"project": "chartprobe", "project_url": "https://github.com/PrafullJ0shi/chartprobe"},
+    "solana perps and prediction markets hackathon": {"project": "liqwatch", "project_url": "https://github.com/PrafullJ0shi/liqwatch"}
+  }
+}
